@@ -33,11 +33,6 @@ RAMSize = 8MBForced
 Optional command / Commande facultative (xdelta3, original named Soul Blade.bin)
 xdelta3 -d -s "Soul Blade.bin" "SoulBlade_Enhanced_v0.1.0.51.xdelta" "SoulBlade Enhanced.bin"
 
-SHA-256 | Original BIN (527473632 bytes)
-f19599f39559ddd4c15066b86687f66e814aa2919138ba1596adaa1bfd900e7a
-SHA-256 | Enhanced BIN (551722752 bytes)
-bca0f2d3dc3cc3fa104ce3f97636f16170d4a8a626d3a4bc07bc9e7baf527e63
-
 Windows PowerShell
 Get-FileHash "Soul Blade.bin" -Algorithm SHA256
 Get-FileHash "SoulBlade Enhanced.bin" -Algorithm SHA256
